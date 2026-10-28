@@ -8,9 +8,7 @@ _Cập nhật lần cuối: {{DATE}}_
 
 Cài đặt, lịch sử và mọi thứ bạn nhập vào ứng dụng chỉ lưu trên điện thoại. Chúng tôi không có máy chủ nhận những dữ liệu này. Xoá ứng dụng, hoặc bấm **Xoá toàn bộ dữ liệu của tôi** trong Cài đặt, sẽ xoá hết.
 
-## Thông tin cơ thể (tuỳ chọn)
-
-Nếu bạn điền **Hồ sơ của tôi** (tuổi, giới tính, chiều cao, cân nặng, mức vận động), ứng dụng dùng ngay trên máy để ước tính nhu cầu mỗi ngày. Dữ liệu không được gửi đi đâu. Đây là ước tính chung, không thay cho lời khuyên y tế.
+Điều này bao gồm các chuyến đi: tên thành viên, khoản chi và số tiền bạn nhập không bao giờ rời khỏi điện thoại, không gửi cho chúng tôi, cho bên quảng cáo hay bên phân tích. Khi bấm Chia sẻ, bảng tổng kết chỉ được gửi tới app bạn chọn.
 
 ## Quảng cáo (Google AdMob)
 

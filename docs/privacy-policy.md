@@ -8,9 +8,7 @@ _Last updated: {{DATE}}_
 
 Your settings, history and everything you type into the app are stored only on your phone. We do not have servers that receive them. Deleting the app, or tapping **Delete all my data** in Settings, removes them.
 
-## Your body profile (optional)
-
-If you fill in **My profile** (age, sex, height, weight, activity level), the app uses it on your phone to estimate daily needs. It is never sent anywhere. These numbers are general estimates, not medical advice.
+This includes your trips: the names of the people, expenses and amounts you enter never leave your phone and are not sent to us, to advertisers or to analytics. When you tap Share, the summary goes only to the app you choose.
 
 ## Advertising (Google AdMob)
 
