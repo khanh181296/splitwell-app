@@ -1,13 +1,13 @@
 {
-  "name": "Wellbits App",
-  "slug": "wellbits-app",
-  "scheme": "wellbits-app",
-  "package": "com.khanhduc.wellbitsapp",
-  "color": "#FF7E55",
-  "emoji": "✨",
-  "reminderTimes": ["09:00", "20:00"],
+  "name": "Splitwell",
+  "slug": "splitwell",
+  "scheme": "splitwell",
+  "package": "com.khanhduc.splitwell",
+  "color": "#2BB673",
+  "emoji": "💸",
+  "reminderTimes": ["20:30"],
   "tabEmoji": {
-    "index": "🏠",
+    "index": "🧾",
     "settings": "⚙️"
   }
 }

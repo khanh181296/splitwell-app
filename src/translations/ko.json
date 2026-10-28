@@ -17,7 +17,7 @@
     "servings_other": "{{count}}인분"
   },
   "tabs": {
-    "home": "홈",
+    "home": "여행",
     "settings": "설정"
   },
   "settings": {
@@ -31,8 +31,8 @@
       "light": "라이트",
       "dark": "다크"
     },
-    "reminders": "매일 알림",
-    "remindersHint": "매일 살짝 알려 드려요",
+    "reminders": "지출 알림",
+    "remindersHint": "저녁 8시 30분에 오늘 지출을 기록하도록 알려 드려요",
     "remindersDenied": "알림이 꺼져 있어요. 휴대폰 설정에서 켜 주세요.",
     "privacy": "광고 개인정보 설정",
     "premium": "{{app}} Plus",
@@ -49,7 +49,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "오늘의 시간이에요. 눌러서 열어 보세요."
+    "body": "오늘 친구들과 쓴 돈이 있나요? {{app}}에 기록하세요."
   },
   "validation": {
     "required": "필수 입력 항목이에요"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}에 오신 걸 환영해요",
-    "languageHint": "하루를 조금 더 편하게 해 주는 작은 도구. 언어를 선택하세요.",
-    "remindersHint": "하루 한 번 부드러운 알림",
+    "languageHint": "여행과 모임 비용을 공평하게 정산, 계정 필요 없어요. 언어를 선택하세요.",
+    "remindersHint": "저녁에 지출 기록 알림",
     "next": "다음",
     "start": "시작해요!"
   },
@@ -195,5 +195,59 @@
     "breakfast": "아침",
     "lunch": "점심",
     "dinner": "저녁"
+  },
+  "split": {
+    "title": "더치페이 💸",
+    "emptyTitle": "친구들과 비용 나누기",
+    "emptyBody": "여행이나 모임을 만들고 누가 무엇을 냈는지 적으면, 누가 누구에게 보낼지 한 번에 보여 줘요.",
+    "newTrip": "새 여행·모임",
+    "trySample": "예시 여행으로 해 보기",
+    "tripMeta": "{{members}}명 · 지출 {{expenses}}건",
+    "sample": {
+      "name": "제주 여행",
+      "currency": "KRW",
+      "members": ["민준", "서연", "도윤", "하윤"],
+      "expenses": [
+        ["숙소", 320000, 0],
+        ["흑돼지 저녁", 140000, 1],
+        ["렌터카", 90000, 2],
+        ["카페", 36000, 3]
+      ]
+    },
+    "editTrip": "여행 편집",
+    "deleteTripTitle": "이 여행을 삭제할까요?",
+    "deleteTripBody": "“{{name}}”과 모든 지출이 삭제돼요.",
+    "tripName": "여행·모임 이름",
+    "tripNamePlaceholder": "예: 제주 여행, 룸메이트",
+    "currency": "통화",
+    "members": "인원 ({{count}}/{{max}})",
+    "membersHint": "한 줄에 한 명, 또는 쉼표로 구분하세요.",
+    "membersPlaceholder": "민준\n서연\n도윤",
+    "deleteTrip": "여행 삭제",
+    "addExpense": "지출 추가",
+    "expenses": "지출",
+    "balances": "정산 현황",
+    "totalSpent": "총 지출",
+    "members_short": "{{count}}명",
+    "perPerson": "1인당 약 {{amount}}",
+    "noExpenses": "아직 지출이 없어요. 아래에서 첫 지출을 추가하세요.",
+    "paidBySplit": "{{name}} 결제 · {{count}}명 분담",
+    "shareTotal": "합계: {{amount}}",
+    "shareLine": "{{from}} → {{to}}: {{amount}}",
+    "allSettled": "모두 정산 완료!",
+    "shareFooter": "Splitwell로 정산했어요",
+    "settleTitle": "누가 누구에게",
+    "share": "정산 결과 공유",
+    "editExpense": "지출 편집",
+    "expenseTitle": "어디에 썼나요?",
+    "expenseTitlePlaceholder": "예: 저녁, 택시, 티켓",
+    "amount": "금액 ({{currency}})",
+    "paidBy": "결제한 사람",
+    "splitAmong": "나눌 사람",
+    "selectNone": "선택 해제",
+    "selectAll": "모두",
+    "eachPays": "1인당 {{amount}} ({{count}}명)",
+    "deleteExpense": "지출 삭제",
+    "deleteExpenseTitle": "이 지출을 삭제할까요?"
   }
 }

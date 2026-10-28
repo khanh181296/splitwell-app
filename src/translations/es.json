@@ -18,7 +18,7 @@
     "servings_other": "{{count}} porciones"
   },
   "tabs": {
-    "home": "Inicio",
+    "home": "Viajes",
     "settings": "Ajustes"
   },
   "settings": {
@@ -32,8 +32,8 @@
       "light": "Claro",
       "dark": "Oscuro"
     },
-    "reminders": "Recordatorio diario",
-    "remindersHint": "Un aviso suave cada día",
+    "reminders": "Recordatorio de gastos",
+    "remindersHint": "Un aviso a las 20:30 para apuntar los gastos del día",
     "remindersDenied": "Las notificaciones están desactivadas. Actívalas en los ajustes del teléfono.",
     "privacy": "Privacidad de anuncios",
     "premium": "{{app}} Plus",
@@ -50,7 +50,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "Es tu momento del día. Toca para abrir."
+    "body": "¿Gastaste algo con amigos hoy? Apúntalo en {{app}}."
   },
   "validation": {
     "required": "Este campo es obligatorio"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Bienvenido a {{app}}",
-    "languageHint": "Pequeñas herramientas para un día más fácil. Elige tu idioma.",
-    "remindersHint": "Un recordatorio diario suave",
+    "languageHint": "Divide gastos de viajes y grupos de forma justa, sin cuenta. Elige tu idioma.",
+    "remindersHint": "Un aviso por la tarde para apuntar gastos",
     "next": "Siguiente",
     "start": "¡Vamos!"
   },
@@ -196,5 +196,59 @@
     "breakfast": "Desayuno",
     "lunch": "Almuerzo",
     "dinner": "Cena"
+  },
+  "split": {
+    "title": "Dividir gastos 💸",
+    "emptyTitle": "Divide gastos con amigos",
+    "emptyBody": "Crea un viaje o grupo, apunta quién pagó qué y mira quién debe a quién con un toque.",
+    "newTrip": "Nuevo viaje o grupo",
+    "trySample": "Probar un viaje de ejemplo",
+    "tripMeta": "{{members}} personas · {{expenses}} gastos",
+    "sample": {
+      "name": "Fin de semana en la playa",
+      "currency": "EUR",
+      "members": ["Lucía", "Mateo", "Sofía", "Hugo"],
+      "expenses": [
+        ["Hotel", 320, 0],
+        ["Cena de marisco", 118.5, 1],
+        ["Coche de alquiler", 84, 2],
+        ["Cafés", 21, 3]
+      ]
+    },
+    "editTrip": "Editar viaje",
+    "deleteTripTitle": "¿Eliminar este viaje?",
+    "deleteTripBody": "Se eliminará «{{name}}» con todos sus gastos.",
+    "tripName": "Nombre del viaje o grupo",
+    "tripNamePlaceholder": "p. ej. Playa, Piso compartido",
+    "currency": "Moneda",
+    "members": "Personas ({{count}}/{{max}})",
+    "membersHint": "Un nombre por línea o separados por comas.",
+    "membersPlaceholder": "Lucía\nMateo\nSofía",
+    "deleteTrip": "Eliminar viaje",
+    "addExpense": "Añadir gasto",
+    "expenses": "Gastos",
+    "balances": "Saldos",
+    "totalSpent": "Total gastado",
+    "members_short": "{{count}} personas",
+    "perPerson": "Unos {{amount}} por persona",
+    "noExpenses": "Aún no hay gastos. Añade el primero abajo.",
+    "paidBySplit": "Pagó {{name}} · entre {{count}}",
+    "shareTotal": "Total: {{amount}}",
+    "shareLine": "{{from}} → {{to}}: {{amount}}",
+    "allSettled": "¡Todos en paz!",
+    "shareFooter": "Dividido con Splitwell",
+    "settleTitle": "Quién paga a quién",
+    "share": "Compartir resumen",
+    "editExpense": "Editar gasto",
+    "expenseTitle": "¿En qué fue?",
+    "expenseTitlePlaceholder": "p. ej. Cena, Taxi, Entradas",
+    "amount": "Importe ({{currency}})",
+    "paidBy": "Pagó",
+    "splitAmong": "Dividir entre",
+    "selectNone": "Ninguno",
+    "selectAll": "Todos",
+    "eachPays": "{{amount}} cada uno ({{count}} personas)",
+    "deleteExpense": "Eliminar gasto",
+    "deleteExpenseTitle": "¿Eliminar este gasto?"
   }
 }

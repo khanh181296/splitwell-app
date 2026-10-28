@@ -18,7 +18,7 @@
     "servings_other": "{{count}} người ăn"
   },
   "tabs": {
-    "home": "Trang chủ",
+    "home": "Chuyến đi",
     "settings": "Cài đặt"
   },
   "settings": {
@@ -32,8 +32,8 @@
       "light": "Sáng",
       "dark": "Tối"
     },
-    "reminders": "Nhắc mỗi ngày",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "reminders": "Nhắc ghi chi tiêu",
+    "remindersHint": "Nhắc nhẹ lúc 20:30 để ghi lại chi tiêu trong ngày",
     "remindersDenied": "Thông báo đang tắt. Hãy bật lại trong cài đặt điện thoại.",
     "privacy": "Quyền riêng tư quảng cáo",
     "premium": "{{app}} Plus",
@@ -50,7 +50,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "Đến giờ rồi nè. Chạm để mở app."
+    "body": "Hôm nay đi chơi có chi gì không? Ghi lại trong {{app}} nhé."
   },
   "validation": {
     "required": "Không được để trống"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Chào mừng tới {{app}}",
-    "languageHint": "Công cụ nhỏ cho mỗi ngày nhẹ nhàng hơn. Chọn ngôn ngữ của bạn.",
-    "remindersHint": "Nhắc nhẹ mỗi ngày",
+    "languageHint": "Chia tiền đi chơi, ăn nhóm thật công bằng, không cần tài khoản. Chọn ngôn ngữ của bạn.",
+    "remindersHint": "Nhắc nhẹ buổi tối để ghi chi tiêu",
     "next": "Tiếp tục",
     "start": "Bắt đầu thôi!"
   },
@@ -196,5 +196,59 @@
     "breakfast": "Bữa sáng",
     "lunch": "Bữa trưa",
     "dinner": "Bữa tối"
+  },
+  "split": {
+    "title": "Chia tiền 💸",
+    "emptyTitle": "Chia tiền cùng bạn bè",
+    "emptyBody": "Tạo chuyến đi hoặc nhóm, ghi ai trả gì, rồi xem ai nợ ai chỉ với một chạm.",
+    "newTrip": "Chuyến đi hoặc nhóm mới",
+    "trySample": "Dùng thử chuyến mẫu",
+    "tripMeta": "{{members}} người · {{expenses}} khoản chi",
+    "sample": {
+      "name": "Đà Lạt cuối tuần",
+      "currency": "VND",
+      "members": ["An", "Bình", "Chi", "Dũng"],
+      "expenses": [
+        ["Khách sạn", 1800000, 0],
+        ["Lẩu gà lá é", 650000, 1],
+        ["Thuê xe máy", 400000, 2],
+        ["Cà phê", 180000, 3]
+      ]
+    },
+    "editTrip": "Sửa chuyến đi",
+    "deleteTripTitle": "Xoá chuyến đi này?",
+    "deleteTripBody": "“{{name}}” và mọi khoản chi sẽ bị xoá.",
+    "tripName": "Tên chuyến đi hoặc nhóm",
+    "tripNamePlaceholder": "Ví dụ: Đà Lạt cuối tuần, Phòng trọ",
+    "currency": "Đơn vị tiền",
+    "members": "Thành viên ({{count}}/{{max}})",
+    "membersHint": "Mỗi dòng một tên, hoặc cách nhau bằng dấu phẩy.",
+    "membersPlaceholder": "An\nBình\nChi",
+    "deleteTrip": "Xoá chuyến đi",
+    "addExpense": "Thêm khoản chi",
+    "expenses": "Khoản chi",
+    "balances": "Số dư",
+    "totalSpent": "Tổng đã chi",
+    "members_short": "{{count}} người",
+    "perPerson": "Khoảng {{amount}} mỗi người",
+    "noExpenses": "Chưa có khoản chi nào. Thêm khoản đầu tiên ở dưới nhé.",
+    "paidBySplit": "{{name}} trả · chia {{count}} người",
+    "shareTotal": "Tổng: {{amount}}",
+    "shareLine": "{{from}} → {{to}}: {{amount}}",
+    "allSettled": "Mọi người đã hoà nhau!",
+    "shareFooter": "Chia bằng app Splitwell",
+    "settleTitle": "Ai trả cho ai",
+    "share": "Chia sẻ bảng tổng kết",
+    "editExpense": "Sửa khoản chi",
+    "expenseTitle": "Chi cho việc gì?",
+    "expenseTitlePlaceholder": "Ví dụ: Ăn tối, Taxi, Vé",
+    "amount": "Số tiền ({{currency}})",
+    "paidBy": "Ai trả",
+    "splitAmong": "Chia cho",
+    "selectNone": "Bỏ chọn",
+    "selectAll": "Tất cả",
+    "eachPays": "Mỗi người {{amount}} ({{count}} người)",
+    "deleteExpense": "Xoá khoản chi",
+    "deleteExpenseTitle": "Xoá khoản chi này?"
   }
 }

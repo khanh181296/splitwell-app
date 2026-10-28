@@ -17,7 +17,7 @@
     "servings_other": "{{count}}人分"
   },
   "tabs": {
-    "home": "ホーム",
+    "home": "旅行",
     "settings": "設定"
   },
   "settings": {
@@ -31,8 +31,8 @@
       "light": "ライト",
       "dark": "ダーク"
     },
-    "reminders": "毎日のリマインダー",
-    "remindersHint": "毎日そっとお知らせ",
+    "reminders": "支出リマインダー",
+    "remindersHint": "夜8:30に今日の支出を記録するようお知らせ",
     "remindersDenied": "通知がオフです。端末の設定でオンにしてください。",
     "privacy": "広告のプライバシー設定",
     "premium": "{{app}} Plus",
@@ -49,7 +49,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "今日の時間です。タップして開きましょう。"
+    "body": "今日は友だちと何か払った？{{app}}に記録しよう。"
   },
   "validation": {
     "required": "必須項目です"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "{{app}}へようこそ",
-    "languageHint": "毎日を少し楽にする小さな道具。言語を選んでください。",
-    "remindersHint": "毎日のやさしいリマインダー",
+    "languageHint": "旅行やグループの費用を公平に割り勘、アカウント不要。言語を選んでください。",
+    "remindersHint": "夜に支出の記録をお知らせ",
     "next": "次へ",
     "start": "はじめよう！"
   },
@@ -195,5 +195,59 @@
     "breakfast": "朝ごはん",
     "lunch": "昼ごはん",
     "dinner": "夜ごはん"
+  },
+  "split": {
+    "title": "割り勘 💸",
+    "emptyTitle": "友だちと費用を割り勘",
+    "emptyBody": "旅行やグループを作って誰が何を払ったか記録すれば、誰が誰にいくら払うかがひと目でわかります。",
+    "newTrip": "新しい旅行・グループ",
+    "trySample": "サンプル旅行で試す",
+    "tripMeta": "{{members}}人・支出{{expenses}}件",
+    "sample": {
+      "name": "箱根旅行",
+      "currency": "JPY",
+      "members": ["はると", "ゆい", "そうた", "さくら"],
+      "expenses": [
+        ["旅館", 48000, 0],
+        ["夕食", 15600, 1],
+        ["電車", 9200, 2],
+        ["カフェ", 3200, 3]
+      ]
+    },
+    "editTrip": "旅行を編集",
+    "deleteTripTitle": "この旅行を削除しますか？",
+    "deleteTripBody": "「{{name}}」とすべての支出が削除されます。",
+    "tripName": "旅行・グループ名",
+    "tripNamePlaceholder": "例：箱根旅行、シェアハウス",
+    "currency": "通貨",
+    "members": "メンバー（{{count}}/{{max}}）",
+    "membersHint": "1行に1人、またはカンマ区切り。",
+    "membersPlaceholder": "はると\nゆい\nそうた",
+    "deleteTrip": "旅行を削除",
+    "addExpense": "支出を追加",
+    "expenses": "支出",
+    "balances": "精算状況",
+    "totalSpent": "合計支出",
+    "members_short": "{{count}}人",
+    "perPerson": "1人あたり約{{amount}}",
+    "noExpenses": "まだ支出がありません。下から最初の支出を追加しましょう。",
+    "paidBySplit": "{{name}}が支払い・{{count}}人で割り勘",
+    "shareTotal": "合計：{{amount}}",
+    "shareLine": "{{from}} → {{to}}：{{amount}}",
+    "allSettled": "全員精算済み！",
+    "shareFooter": "Splitwellで割り勘",
+    "settleTitle": "誰が誰に払う",
+    "share": "精算結果を共有",
+    "editExpense": "支出を編集",
+    "expenseTitle": "何の支出？",
+    "expenseTitlePlaceholder": "例：夕食、タクシー、チケット",
+    "amount": "金額（{{currency}}）",
+    "paidBy": "支払った人",
+    "splitAmong": "割り勘する人",
+    "selectNone": "選択解除",
+    "selectAll": "全員",
+    "eachPays": "1人{{amount}}（{{count}}人）",
+    "deleteExpense": "支出を削除",
+    "deleteExpenseTitle": "この支出を削除しますか？"
   }
 }

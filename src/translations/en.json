@@ -18,7 +18,7 @@
     "servings_other": "{{count}} servings"
   },
   "tabs": {
-    "home": "Home",
+    "home": "Trips",
     "settings": "Settings"
   },
   "settings": {
@@ -32,8 +32,8 @@
       "light": "Light",
       "dark": "Dark"
     },
-    "reminders": "Daily reminder",
-    "remindersHint": "A gentle nudge every day",
+    "reminders": "Expense reminder",
+    "remindersHint": "A gentle nudge at 8:30 pm to log today's spending",
     "remindersDenied": "Notifications are off. Turn them on in your phone settings.",
     "privacy": "Ad privacy choices",
     "premium": "{{app}} Plus",
@@ -50,7 +50,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "Your daily moment is ready. Tap to open."
+    "body": "Spent anything with friends today? Log it in {{app}}."
   },
   "validation": {
     "required": "This field is required"
@@ -162,8 +162,8 @@
   },
   "welcome": {
     "languageTitle": "Welcome to {{app}}",
-    "languageHint": "Small tools that make every day easier. Pick your language.",
-    "remindersHint": "A gentle daily reminder",
+    "languageHint": "Split trip and group costs fairly, no account needed. Pick your language.",
+    "remindersHint": "A nudge in the evening to log spending",
     "next": "Next",
     "start": "Let’s go!"
   },
@@ -196,5 +196,59 @@
     "breakfast": "Breakfast",
     "lunch": "Lunch",
     "dinner": "Dinner"
+  },
+  "split": {
+    "title": "Split the bill 💸",
+    "emptyTitle": "Split costs with friends",
+    "emptyBody": "Add a trip or group, log who paid for what, and see who owes whom in one tap.",
+    "newTrip": "New trip or group",
+    "trySample": "Try a sample trip",
+    "tripMeta": "{{members}} people · {{expenses}} expenses",
+    "sample": {
+      "name": "Beach weekend",
+      "currency": "USD",
+      "members": ["Alex", "Sam", "Jordan", "Taylor"],
+      "expenses": [
+        ["Hotel", 360, 0],
+        ["Seafood dinner", 128.5, 1],
+        ["Car rental", 90, 2],
+        ["Coffee", 24, 3]
+      ]
+    },
+    "editTrip": "Edit trip",
+    "deleteTripTitle": "Delete this trip?",
+    "deleteTripBody": "“{{name}}” and all its expenses will be deleted.",
+    "tripName": "Trip or group name",
+    "tripNamePlaceholder": "e.g. Beach weekend, Flatmates",
+    "currency": "Currency",
+    "members": "People ({{count}}/{{max}})",
+    "membersHint": "One name per line, or separate with commas.",
+    "membersPlaceholder": "Alex\nSam\nJordan",
+    "deleteTrip": "Delete trip",
+    "addExpense": "Add expense",
+    "expenses": "Expenses",
+    "balances": "Balances",
+    "totalSpent": "Total spent",
+    "members_short": "{{count}} people",
+    "perPerson": "About {{amount}} per person",
+    "noExpenses": "No expenses yet. Add the first one below.",
+    "paidBySplit": "{{name}} paid · split {{count}} ways",
+    "shareTotal": "Total: {{amount}}",
+    "shareLine": "{{from}} → {{to}}: {{amount}}",
+    "allSettled": "Everyone is even!",
+    "shareFooter": "Split with Splitwell",
+    "settleTitle": "Who pays whom",
+    "share": "Share summary",
+    "editExpense": "Edit expense",
+    "expenseTitle": "What was it?",
+    "expenseTitlePlaceholder": "e.g. Dinner, Taxi, Tickets",
+    "amount": "Amount ({{currency}})",
+    "paidBy": "Paid by",
+    "splitAmong": "Split between",
+    "selectNone": "Clear",
+    "selectAll": "Everyone",
+    "eachPays": "{{amount}} each for {{count}} people",
+    "deleteExpense": "Delete expense",
+    "deleteExpenseTitle": "Delete this expense?"
   }
 }

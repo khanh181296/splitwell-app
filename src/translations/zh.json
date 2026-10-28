@@ -17,7 +17,7 @@
     "servings_other": "{{count}} 人份"
   },
   "tabs": {
-    "home": "首页",
+    "home": "行程",
     "settings": "设置"
   },
   "settings": {
@@ -31,8 +31,8 @@
       "light": "浅色",
       "dark": "深色"
     },
-    "reminders": "每日提醒",
-    "remindersHint": "每天轻轻提醒",
+    "reminders": "记账提醒",
+    "remindersHint": "每晚 8:30 提醒记录当天支出",
     "remindersDenied": "通知已关闭，请在手机设置中开启。",
     "privacy": "广告隐私选项",
     "premium": "{{app}} Plus",
@@ -49,7 +49,7 @@
   },
   "reminders": {
     "title": "{{app}} ✨",
-    "body": "你的每日时刻到了，点击打开。"
+    "body": "今天和朋友有花钱吗？在 {{app}} 里记一下吧。"
   },
   "validation": {
     "required": "此项为必填"
@@ -161,8 +161,8 @@
   },
   "welcome": {
     "languageTitle": "欢迎来到 {{app}}",
-    "languageHint": "让每天更轻松的小工具。请选择语言。",
-    "remindersHint": "每天一次温柔提醒",
+    "languageHint": "公平分摊旅行和聚会费用，无需注册。请选择语言。",
+    "remindersHint": "晚上提醒记录支出",
     "next": "下一步",
     "start": "开始吧！"
   },
@@ -195,5 +195,59 @@
     "breakfast": "早餐",
     "lunch": "午餐",
     "dinner": "晚餐"
+  },
+  "split": {
+    "title": "AA 分账 💸",
+    "emptyTitle": "和朋友一起分账",
+    "emptyBody": "创建行程或小组，记下谁付了什么，一键看清谁该给谁多少钱。",
+    "newTrip": "新建行程或小组",
+    "trySample": "试用示例行程",
+    "tripMeta": "{{members}} 人 · {{expenses}} 笔支出",
+    "sample": {
+      "name": "三亚周末",
+      "currency": "CNY",
+      "members": ["子轩", "欣怡", "浩然", "梓涵"],
+      "expenses": [
+        ["酒店", 1600, 0],
+        ["海鲜晚餐", 520, 1],
+        ["租车", 360, 2],
+        ["咖啡", 96, 3]
+      ]
+    },
+    "editTrip": "编辑行程",
+    "deleteTripTitle": "删除这个行程？",
+    "deleteTripBody": "“{{name}}”及所有支出将被删除。",
+    "tripName": "行程或小组名称",
+    "tripNamePlaceholder": "例如：三亚周末、合租室友",
+    "currency": "货币",
+    "members": "成员（{{count}}/{{max}}）",
+    "membersHint": "每行一个名字，或用逗号分隔。",
+    "membersPlaceholder": "子轩\n欣怡\n浩然",
+    "deleteTrip": "删除行程",
+    "addExpense": "添加支出",
+    "expenses": "支出",
+    "balances": "结余",
+    "totalSpent": "总支出",
+    "members_short": "{{count}} 人",
+    "perPerson": "人均约 {{amount}}",
+    "noExpenses": "还没有支出，在下面添加第一笔吧。",
+    "paidBySplit": "{{name}} 付款 · {{count}} 人分摊",
+    "shareTotal": "合计：{{amount}}",
+    "shareLine": "{{from}} → {{to}}：{{amount}}",
+    "allSettled": "大家都结清啦！",
+    "shareFooter": "用 Splitwell 分账",
+    "settleTitle": "谁该给谁",
+    "share": "分享结算",
+    "editExpense": "编辑支出",
+    "expenseTitle": "花在哪里？",
+    "expenseTitlePlaceholder": "例如：晚餐、打车、门票",
+    "amount": "金额（{{currency}}）",
+    "paidBy": "付款人",
+    "splitAmong": "分摊人",
+    "selectNone": "取消全选",
+    "selectAll": "全部",
+    "eachPays": "每人 {{amount}}（{{count}} 人）",
+    "deleteExpense": "删除支出",
+    "deleteExpenseTitle": "删除这笔支出？"
   }
 }
