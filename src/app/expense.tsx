@@ -15,6 +15,7 @@ import {
   useSplitStore,
   useTrip,
 } from '@/features/split'
+import { maybeShowInterstitial } from '@/lib/ads'
 import { analytics } from '@/lib/analytics'
 import { useLanguage } from '@/lib/i18n'
 import { playEffect } from '@/lib/sound'
@@ -63,6 +64,7 @@ export default function ExpenseScreen() {
     playEffect('add')
     if (!existing) analytics.track({ name: 'expense_added', sharers: splitAmong.length })
     router.back()
+    maybeShowInterstitial()
   }
 
   const remove = () =>
