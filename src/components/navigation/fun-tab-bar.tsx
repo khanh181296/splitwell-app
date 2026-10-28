@@ -51,7 +51,7 @@ export function FunTabBar({
         onLayout={(event) => setWidth(event.nativeEvent.layout.width - 12)}
         className="flex-row rounded-full border border-border bg-card p-1.5"
         style={{
-          shadowColor: '#7a3b1d',
+          shadowColor: colors.foreground,
           shadowOpacity: 0.12,
           shadowRadius: 14,
           shadowOffset: { width: 0, height: 6 },

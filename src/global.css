@@ -4,43 +4,43 @@
 
 /* Keep in sync with src/lib/theme/palette.ts (enforced by palette.test.ts) */
 :root {
-  --background: 255 250 243;
-  --foreground: 64 44 32;
+  --background: 243 252 248;
+  --foreground: 24 57 41;
   --card: 255 255 255;
-  --card-foreground: 64 44 32;
-  --muted: 255 241 230;
-  --muted-foreground: 146 116 98;
+  --card-foreground: 24 57 41;
+  --muted: 227 247 238;
+  --muted-foreground: 92 132 113;
   --primary: 43 182 115;
   --primary-foreground: 255 255 255;
-  --secondary: 255 232 218;
-  --secondary-foreground: 128 64 34;
+  --secondary: 216 248 233;
+  --secondary-foreground: 34 119 78;
   --destructive: 226 72 72;
   --destructive-foreground: 255 255 255;
   --success: 48 168 112;
   --warning: 236 156 40;
-  --border: 247 228 214;
-  --input: 240 220 205;
+  --border: 214 240 227;
+  --input: 198 231 215;
   --ring: 43 182 115;
-  --overlay: 64 44 32;
+  --overlay: 24 57 41;
 }
 
 .dark:root {
-  --background: 30 23 20;
-  --foreground: 255 241 232;
-  --card: 45 35 30;
-  --card-foreground: 255 241 232;
-  --muted: 58 46 39;
-  --muted-foreground: 200 172 154;
+  --background: 15 31 23;
+  --foreground: 237 247 242;
+  --card: 25 46 36;
+  --card-foreground: 237 247 242;
+  --muted: 34 57 46;
+  --muted-foreground: 163 194 179;
   --primary: 75 193 136;
-  --primary-foreground: 45 22 10;
-  --secondary: 72 52 42;
-  --secondary-foreground: 255 222 202;
+  --primary-foreground: 12 49 31;
+  --secondary: 39 73 57;
+  --secondary-foreground: 194 244 220;
   --destructive: 255 110 110;
   --destructive-foreground: 45 10 10;
   --success: 88 204 146;
   --warning: 250 186 80;
-  --border: 66 51 43;
-  --input: 84 65 55;
+  --border: 44 68 57;
+  --input: 55 83 69;
   --ring: 75 193 136;
   --overlay: 0 0 0;
 }
