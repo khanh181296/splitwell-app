@@ -250,5 +250,9 @@
     "eachPays": "{{amount}} each for {{count}} people",
     "deleteExpense": "Delete expense",
     "deleteExpenseTitle": "Delete this expense?"
+  },
+  "share": {
+    "copied": "Copied. Paste it into a message or an email.",
+    "failed": "Could not share. Please try again."
   }
 }

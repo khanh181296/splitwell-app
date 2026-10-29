@@ -249,5 +249,9 @@
     "eachPays": "1人{{amount}}（{{count}}人）",
     "deleteExpense": "支出を削除",
     "deleteExpenseTitle": "この支出を削除しますか？"
+  },
+  "share": {
+    "copied": "コピーしました。メッセージやメールに貼り付けてください。",
+    "failed": "共有できませんでした。もう一度お試しください。"
   }
 }

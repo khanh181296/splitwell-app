@@ -3,10 +3,11 @@ import { router, useLocalSearchParams } from 'expo-router'
 import { ArrowRight, Pencil, Plus, Share2 } from 'lucide-react-native'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { Pressable, Share, View } from 'react-native'
+import { Pressable, View } from 'react-native'
 import Animated, { FadeIn, FadeInDown } from 'react-native-reanimated'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 
+import { toast } from '@/components/feedback'
 import { SubScreen } from '@/components/layout/sub-screen'
 import { Button, Icon, SegmentedControl, Text } from '@/components/ui'
 import {
@@ -20,6 +21,7 @@ import {
 } from '@/features/split'
 import { analytics } from '@/lib/analytics'
 import { useLanguage } from '@/lib/i18n'
+import { shareText } from '@/lib/share'
 import { playEffect } from '@/lib/sound'
 
 type Tab = 'expenses' | 'balances'
@@ -180,7 +182,9 @@ function Balances({ trip }: { trip: Trip }) {
     ]
     playEffect('whoosh')
     analytics.track({ name: 'summary_shared', transfers: transfers.length })
-    await Share.share({ message: lines.join('\n') })
+    const result = await shareText(lines.join('\n'))
+    if (result === 'copied') toast.success(t('share.copied'))
+    else if (result === 'failed') toast.error(t('share.failed'))
   }
 
   return (

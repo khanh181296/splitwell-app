@@ -250,5 +250,9 @@
     "eachPays": "Mỗi người {{amount}} ({{count}} người)",
     "deleteExpense": "Xoá khoản chi",
     "deleteExpenseTitle": "Xoá khoản chi này?"
+  },
+  "share": {
+    "copied": "Đã sao chép. Dán vào tin nhắn hoặc email để gửi nhé.",
+    "failed": "Chưa chia sẻ được. Vui lòng thử lại."
   }
 }
