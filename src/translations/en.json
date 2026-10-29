@@ -46,7 +46,8 @@
     "terms": "Terms of use",
     "deleteData": "Delete all my data",
     "deleteDataConfirm": "Delete all your data?",
-    "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored."
+    "deleteDataMessage": "All your data and settings on this phone will be deleted and can't be restored.",
+    "about": "About"
   },
   "reminders": {
     "title": "{{app}} ✨",
@@ -254,5 +255,9 @@
   "share": {
     "copied": "Copied. Paste it into a message or an email.",
     "failed": "Could not share. Please try again."
+  },
+  "about": {
+    "version": "Version {{version}}",
+    "madeBy": "Made with 💛 by Wellbits Studio"
   }
 }

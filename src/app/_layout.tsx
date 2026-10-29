@@ -94,6 +94,7 @@ function RootLayout() {
         <Stack.Screen name="trip/[id]" />
         <Stack.Screen name="trip-edit" />
         <Stack.Screen name="expense" />
+        <Stack.Screen name="about" />
         <Stack.Screen name="licenses" />
         <Stack.Screen name="feedback" />
         <Stack.Screen name="legal/[doc]" />
