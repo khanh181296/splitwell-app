@@ -250,7 +250,8 @@
     "selectAll": "Tất cả",
     "eachPays": "Mỗi người {{amount}} ({{count}} người)",
     "deleteExpense": "Xoá khoản chi",
-    "deleteExpenseTitle": "Xoá khoản chi này?"
+    "deleteExpenseTitle": "Xoá khoản chi này?",
+    "total": "Tổng"
   },
   "share": {
     "copied": "Đã sao chép. Dán vào tin nhắn hoặc email để gửi nhé.",

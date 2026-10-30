@@ -46,7 +46,7 @@ export default function TripEditScreen() {
     const tripId = useSplitStore
       .getState()
       .saveTrip({ id: existing?.id, name: name.trim(), emoji, currency, members })
-    playEffect('add')
+    playEffect('kaching')
     if (existing) router.back()
     else {
       analytics.track({ name: 'trip_created', members: count, sample: false })

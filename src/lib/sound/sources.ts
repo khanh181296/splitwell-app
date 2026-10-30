@@ -11,6 +11,9 @@ export const EFFECTS = {
   timer: require('../../../assets/sounds/timer.m4a'),
   badge: require('../../../assets/sounds/badge.m4a'),
   whoosh: require('../../../assets/sounds/whoosh.m4a'),
+  kaching: require('../../../assets/sounds/kaching.m4a'),
+  printer: require('../../../assets/sounds/printer.m4a'),
+  coin: require('../../../assets/sounds/coin.m4a'),
 } as const
 
 export type MusicTrack = keyof typeof MUSIC

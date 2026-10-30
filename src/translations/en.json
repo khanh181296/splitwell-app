@@ -250,7 +250,8 @@
     "selectAll": "Everyone",
     "eachPays": "{{amount}} each for {{count}} people",
     "deleteExpense": "Delete expense",
-    "deleteExpenseTitle": "Delete this expense?"
+    "deleteExpenseTitle": "Delete this expense?",
+    "total": "Total"
   },
   "share": {
     "copied": "Copied. Paste it into a message or an email.",

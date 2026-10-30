@@ -1,12 +1,12 @@
 import { router } from 'expo-router'
 import { Plus } from 'lucide-react-native'
 import { useTranslation } from 'react-i18next'
-import { Pressable, View } from 'react-native'
+import { View } from 'react-native'
 import Animated, { FadeInDown } from 'react-native-reanimated'
 
 import { Float } from '@/components/motion'
 import { Button, Screen, Text } from '@/components/ui'
-import { formatMoney, tripTotal, useSplitStore } from '@/features/split'
+import { formatMoney, TripTicket, tripTotal, useSplitStore } from '@/features/split'
 import { analytics } from '@/lib/analytics'
 import { useLanguage } from '@/lib/i18n'
 import { playEffect, useScreenMusic } from '@/lib/sound'
@@ -40,7 +40,7 @@ export default function TripsScreen() {
         splitAmong: members.map((member) => member.id),
       })
     }
-    playEffect('add')
+    playEffect('kaching')
     analytics.track({ name: 'trip_created', members: members.length, sample: true })
     router.push({ pathname: '/trip/[id]', params: { id } })
   }
@@ -79,29 +79,20 @@ export default function TripsScreen() {
         <>
           {trips.map((trip, index) => (
             <Animated.View key={trip.id} entering={FadeInDown.delay(index * 60)}>
-              <Pressable
-                accessibilityRole="button"
-                onPress={() => router.push({ pathname: '/trip/[id]', params: { id: trip.id } })}
-                className="flex-row items-center gap-3 rounded-3xl border border-border bg-card p-4 active:opacity-80"
-              >
-                <View className="size-14 items-center justify-center rounded-2xl bg-secondary">
-                  <Text className="text-3xl">{trip.emoji}</Text>
-                </View>
-                <View className="flex-1">
-                  <Text variant="h3" numberOfLines={1}>
-                    {trip.name}
-                  </Text>
-                  <Text variant="caption" tone="muted">
-                    {t('split.tripMeta', {
-                      members: trip.members.length,
-                      expenses: trip.expenses.length,
-                    })}
-                  </Text>
-                </View>
-                <Text variant="label" tone="primary">
-                  {formatMoney(tripTotal(trip), trip.currency, language)}
-                </Text>
-              </Pressable>
+              <TripTicket
+                trip={trip}
+                total={formatMoney(tripTotal(trip), trip.currency, language)}
+                totalLabel={t('split.total')}
+                meta={t('split.tripMeta', {
+                  members: trip.members.length,
+                  expenses: trip.expenses.length,
+                })}
+                date={new Intl.DateTimeFormat(language, {
+                  day: 'numeric',
+                  month: 'short',
+                  year: 'numeric',
+                }).format(trip.createdAt)}
+              />
             </Animated.View>
           ))}
           <Button

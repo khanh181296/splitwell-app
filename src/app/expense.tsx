@@ -61,7 +61,7 @@ export default function ExpenseScreen() {
       splitAmong,
     })
     void Haptics.notificationAsync(Haptics.NotificationFeedbackType.Success)
-    playEffect('add')
+    playEffect('kaching')
     if (!existing) analytics.track({ name: 'expense_added', sharers: splitAmong.length })
     router.back()
     maybeShowInterstitial()

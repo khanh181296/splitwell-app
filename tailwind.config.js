@@ -17,6 +17,12 @@ const tokens = [
   'input',
   'ring',
   'overlay',
+  'navy',
+  'mango',
+  'coral',
+  'stamp',
+  'paper',
+  'sky',
 ]
 
 /** @type {import('tailwindcss').Config} */

@@ -14,6 +14,8 @@ import {
   balances,
   currencyDigits,
   formatMoney,
+  Receipt,
+  ReceiptRule,
   settleUp,
   type Trip,
   tripTotal,
@@ -162,6 +164,7 @@ function Balances({ trip }: { trip: Trip }) {
   const net = balances(trip)
   const transfers = settleUp(net, currencyDigits(trip.currency))
   const largest = Math.max(1, ...Object.values(net).map(Math.abs))
+  const [width, setWidth] = useState(0)
   const money = (amount: number) => formatMoney(amount, trip.currency, language)
   const name = (memberId: string) => trip.members.find((m) => m.id === memberId)?.name ?? '?'
 
@@ -182,7 +185,7 @@ function Balances({ trip }: { trip: Trip }) {
       '',
       t('split.shareFooter'),
     ]
-    playEffect('whoosh')
+    playEffect('printer')
     analytics.track({ name: 'summary_shared', transfers: transfers.length })
     const result = await shareText(lines.join('\n'))
     if (result === 'copied') toast.success(t('share.copied'))
@@ -196,58 +199,80 @@ function Balances({ trip }: { trip: Trip }) {
           const value = net[member.id] ?? 0
           const width = `${Math.max(4, (Math.abs(value) / largest) * 100)}%` as const
           return (
-            <Animated.View
-              key={member.id}
-              entering={FadeInDown.delay(index * 50)}
-              className="gap-1"
-            >
-              <View className="flex-row justify-between gap-3">
-                <Text variant="label" numberOfLines={1} className="flex-1">
-                  {member.name}
-                </Text>
-                <Text
-                  variant="label"
-                  className={value > 0 ? 'text-primary' : value < 0 ? 'text-destructive' : ''}
-                >
-                  {value > 0 ? '+' : ''}
-                  {money(value)}
-                </Text>
-              </View>
-              <View className="h-2.5 overflow-hidden rounded-full bg-muted">
-                <View
-                  className={`h-full rounded-full ${value >= 0 ? 'bg-primary' : 'bg-destructive'}`}
-                  style={{ width }}
-                />
+            <Animated.View key={member.id} entering={FadeInDown.delay(index * 50)}>
+              <View className="gap-1">
+                <View className="flex-row justify-between gap-3">
+                  <Text variant="label" numberOfLines={1} className="flex-1">
+                    {member.name}
+                  </Text>
+                  <Text
+                    variant="label"
+                    className={value > 0 ? 'text-success' : value < 0 ? 'text-destructive' : ''}
+                  >
+                    {value > 0 ? '+' : ''}
+                    {money(value)}
+                  </Text>
+                </View>
+                <View className="h-2.5 overflow-hidden rounded-full bg-muted">
+                  <View
+                    className={`h-full rounded-full ${value >= 0 ? 'bg-success' : 'bg-destructive'}`}
+                    style={{ width }}
+                  />
+                </View>
               </View>
             </Animated.View>
           )
         })}
       </View>
 
-      <Text variant="h3">{t('split.settleTitle')}</Text>
-      {transfers.length ? (
-        transfers.map((item, index) => (
-          <Animated.View key={`${item.from}-${item.to}`} entering={FadeInDown.delay(index * 70)}>
-            <View className="flex-row items-center gap-2 rounded-2xl bg-secondary p-4">
-              <Text variant="label" numberOfLines={1} className="max-w-[30%]">
-                {name(item.from)}
-              </Text>
-              <Icon as={ArrowRight} size={18} color="primary" />
-              <Text variant="label" numberOfLines={1} className="flex-1">
-                {name(item.to)}
-              </Text>
-              <Text variant="label" tone="primary">
-                {money(item.amount)}
-              </Text>
+      <View onLayout={(e) => setWidth(e.nativeEvent.layout.width)}>
+        <Receipt width={width}>
+          <View className="items-center gap-0.5">
+            <Text className="text-2xl">{trip.emoji}</Text>
+            <Text className="font-nunito-black text-base uppercase tracking-widest">
+              {t('split.settleTitle')}
+            </Text>
+            <Text variant="caption" tone="muted" numberOfLines={1}>
+              {trip.name}
+            </Text>
+          </View>
+          <ReceiptRule />
+          {transfers.length ? (
+            transfers.map((item, index) => (
+              <Animated.View
+                key={`${item.from}-${item.to}`}
+                entering={FadeInDown.delay(200 + index * 140)}
+              >
+                <View className="flex-row items-center gap-2">
+                  <Text className="max-w-[30%] font-nunito-bold" numberOfLines={1}>
+                    {name(item.from)}
+                  </Text>
+                  <Icon as={ArrowRight} size={16} color="coral" />
+                  <Text className="flex-1 font-nunito-bold" numberOfLines={1}>
+                    {name(item.to)}
+                  </Text>
+                  <Text className="font-nunito-black text-primary">{money(item.amount)}</Text>
+                </View>
+              </Animated.View>
+            ))
+          ) : (
+            <View className="items-center gap-1 py-2">
+              <View className="-rotate-6 rounded-lg border-2 border-stamp px-3 py-1">
+                <Text className="font-nunito-black text-lg uppercase tracking-widest text-stamp">
+                  {t('split.allSettled')}
+                </Text>
+              </View>
             </View>
-          </Animated.View>
-        ))
-      ) : (
-        <View className="items-center gap-1 rounded-2xl bg-secondary p-5">
-          <Text className="text-4xl">🎉</Text>
-          <Text variant="label">{t('split.allSettled')}</Text>
-        </View>
-      )}
+          )}
+          <ReceiptRule />
+          <View className="flex-row justify-between">
+            <Text className="font-nunito-bold uppercase tracking-widest" tone="muted">
+              {t('split.total')}
+            </Text>
+            <Text className="font-nunito-black">{money(tripTotal(trip))}</Text>
+          </View>
+        </Receipt>
+      </View>
 
       <Button
         variant="outline"

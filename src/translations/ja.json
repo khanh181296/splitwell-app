@@ -249,7 +249,8 @@
     "selectAll": "全員",
     "eachPays": "1人{{amount}}（{{count}}人）",
     "deleteExpense": "支出を削除",
-    "deleteExpenseTitle": "この支出を削除しますか？"
+    "deleteExpenseTitle": "この支出を削除しますか？",
+    "total": "合計"
   },
   "share": {
     "copied": "コピーしました。メッセージやメールに貼り付けてください。",

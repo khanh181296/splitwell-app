@@ -249,7 +249,8 @@
     "selectAll": "모두",
     "eachPays": "1인당 {{amount}} ({{count}}명)",
     "deleteExpense": "지출 삭제",
-    "deleteExpenseTitle": "이 지출을 삭제할까요?"
+    "deleteExpenseTitle": "이 지출을 삭제할까요?",
+    "total": "합계"
   },
   "share": {
     "copied": "복사했어요. 메시지나 이메일에 붙여 넣으세요.",

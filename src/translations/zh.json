@@ -249,7 +249,8 @@
     "selectAll": "全部",
     "eachPays": "每人 {{amount}}（{{count}} 人）",
     "deleteExpense": "删除支出",
-    "deleteExpenseTitle": "删除这笔支出？"
+    "deleteExpenseTitle": "删除这笔支出？",
+    "total": "合计"
   },
   "share": {
     "copied": "已复制，粘贴到消息或邮件中发送吧。",

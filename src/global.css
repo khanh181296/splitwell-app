@@ -4,43 +4,55 @@
 
 /* Keep in sync with src/lib/theme/palette.ts (enforced by palette.test.ts) */
 :root {
-  --background: 243 252 248;
-  --foreground: 24 57 41;
-  --card: 255 255 255;
-  --card-foreground: 24 57 41;
-  --muted: 227 247 238;
-  --muted-foreground: 92 132 113;
-  --primary: 43 182 115;
+  --background: 250 245 236;
+  --foreground: 28 38 64;
+  --card: 255 253 248;
+  --card-foreground: 28 38 64;
+  --muted: 241 233 218;
+  --muted-foreground: 110 112 128;
+  --primary: 26 122 140;
   --primary-foreground: 255 255 255;
-  --secondary: 216 248 233;
-  --secondary-foreground: 34 119 78;
-  --destructive: 226 72 72;
+  --secondary: 225 240 238;
+  --secondary-foreground: 14 84 98;
+  --destructive: 214 72 64;
   --destructive-foreground: 255 255 255;
-  --success: 48 168 112;
-  --warning: 236 156 40;
-  --border: 214 240 227;
-  --input: 198 231 215;
-  --ring: 43 182 115;
-  --overlay: 24 57 41;
+  --success: 40 150 100;
+  --warning: 236 150 40;
+  --border: 228 218 198;
+  --input: 214 202 180;
+  --ring: 26 122 140;
+  --overlay: 28 38 64;
+  --navy: 28 38 64;
+  --mango: 246 168 56;
+  --coral: 240 104 84;
+  --stamp: 196 52 60;
+  --paper: 255 252 244;
+  --sky: 120 190 220;
 }
 
 .dark:root {
-  --background: 15 31 23;
-  --foreground: 237 247 242;
-  --card: 25 46 36;
-  --card-foreground: 237 247 242;
-  --muted: 34 57 46;
-  --muted-foreground: 163 194 179;
-  --primary: 75 193 136;
-  --primary-foreground: 12 49 31;
-  --secondary: 39 73 57;
-  --secondary-foreground: 194 244 220;
-  --destructive: 255 110 110;
-  --destructive-foreground: 45 10 10;
-  --success: 88 204 146;
-  --warning: 250 186 80;
-  --border: 44 68 57;
-  --input: 55 83 69;
-  --ring: 75 193 136;
+  --background: 18 22 36;
+  --foreground: 236 232 220;
+  --card: 28 34 52;
+  --card-foreground: 236 232 220;
+  --muted: 36 44 64;
+  --muted-foreground: 160 164 180;
+  --primary: 80 196 210;
+  --primary-foreground: 10 30 40;
+  --secondary: 24 60 70;
+  --secondary-foreground: 200 236 240;
+  --destructive: 255 120 110;
+  --destructive-foreground: 40 10 10;
+  --success: 110 210 150;
+  --warning: 250 180 80;
+  --border: 48 56 80;
+  --input: 60 70 96;
+  --ring: 80 196 210;
   --overlay: 0 0 0;
+  --navy: 12 16 30;
+  --mango: 250 186 90;
+  --coral: 255 130 110;
+  --stamp: 240 96 104;
+  --paper: 40 46 66;
+  --sky: 90 160 200;
 }

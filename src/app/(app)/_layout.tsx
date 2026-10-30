@@ -1,8 +1,7 @@
 import { Redirect, Tabs } from 'expo-router'
 import { useTranslation } from 'react-i18next'
 
-import { BRAND } from '@/brand'
-import { FunTabBar } from '@/components/navigation/fun-tab-bar'
+import { StampTabBar } from '@/components/navigation/stamp-tab-bar'
 import { useAppStore } from '@/features/app'
 
 export default function AppLayout() {
@@ -12,10 +11,7 @@ export default function AppLayout() {
   if (!onboarded) return <Redirect href="/welcome" />
 
   return (
-    <Tabs
-      tabBar={(props) => <FunTabBar {...props} emoji={BRAND.tabEmoji} />}
-      screenOptions={{ headerShown: false }}
-    >
+    <Tabs tabBar={(props) => <StampTabBar {...props} />} screenOptions={{ headerShown: false }}>
       <Tabs.Screen
         name="index"
         options={{ title: t('tabs.home'), tabBarButtonTestID: 'tab-home' }}
