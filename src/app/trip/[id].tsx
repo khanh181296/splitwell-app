@@ -110,11 +110,13 @@ function Expenses({ trip }: { trip: Trip }) {
 
   if (!trip.expenses.length) {
     return (
-      <Animated.View entering={FadeIn} className="items-center gap-2 py-10">
-        <Text className="text-5xl">🧾</Text>
-        <Text tone="muted" className="text-center">
-          {t('split.noExpenses')}
-        </Text>
+      <Animated.View entering={FadeIn}>
+        <View className="items-center gap-2 py-10">
+          <Text className="text-5xl">🧾</Text>
+          <Text tone="muted" className="text-center">
+            {t('split.noExpenses')}
+          </Text>
+        </View>
       </Animated.View>
     )
   }
